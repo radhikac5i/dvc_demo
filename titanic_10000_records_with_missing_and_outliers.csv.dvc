@@ -1,0 +1,5 @@
+outs:
+- md5: 85dcf881dd53b66490bd1ccc23000257
+  size: 386739
+  hash: md5
+  path: titanic_10000_records_with_missing_and_outliers.csv

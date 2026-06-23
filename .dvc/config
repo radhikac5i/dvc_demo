@@ -1,0 +1,4 @@
+[core]
+    remote = localfolder
+['remote "localfolder"']
+    url = D:\Radhika.Halde_course5i.com\OneDrive - Course5 Intelligence Limited\Documents\Radhika_course5i_folder\demo\DVC demo
